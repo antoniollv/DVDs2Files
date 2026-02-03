@@ -1,0 +1,28 @@
+# Temporary files
+tmp/
+*.tmp
+*.log
+
+# Output videos
+videos/
+*.mp4
+*.avi
+*.mkv
+
+# DVD content
+DVDs/*/
+
+# Backup files
+*.bak
+*~
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+Thumbs.db
+desktop.ini
